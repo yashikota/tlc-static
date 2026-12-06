@@ -17,10 +17,10 @@ import urllib.request
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-REV = '5073dc59fc5b1e90558b178f034f910a0d1aab2d'
+REV = 'ee917f66ce5cd75fe18845f5fdd9aa0dbdf41e9c'
 # Commit time of REV (UTC). TLC derives its CalVer version from the build
 # timestamp, so pinning it makes every platform report the same version.
-REV_TIME = '2026-12-03T19:15:47'
+REV_TIME = '2026-12-06T04:50:35'
 VERSION = REV_TIME[:10].replace('-', '.') + '.' + REV_TIME[11:].replace(':', '')
 TARGETS = ['linux-amd64', 'linux-arm64', 'macos-arm64', 'windows-amd64']
 ANT = {

@@ -1,6 +1,6 @@
 # Release verification
 
-Each native build uses TLA+ source commit ee917f66ce5cd75fe18845f5fdd9aa0dbdf41e9c.
+Each native build uses TLA+ source commit 308bdb6df1b3f4e3cea97d274c9624d41c70d884.
 The same JAR is tested on the JVM before building the native executable.
 
 | Case | Required result |

@@ -4,7 +4,7 @@
 #   docker build --target runtime -t tlc-static .  # FROM scratch image
 # The toolchain is chosen from the build platform's CPU (amd64 or arm64).
 
-ARG TLA_REV=865079098ff49444e6e0b814adf9f88699db9d61
+ARG TLA_REV=cc8aa015febd8504d74f19b475da489848af9de9
 
 FROM ghcr.io/graalvm/native-image-community@sha256:bd08fee5f6effb210e829f434e5b5341d9b5b321ddc47363a241853723c810eb AS toolchain-amd64
 ENV TLC_TOOLCHAIN=ghcr.io/graalvm/native-image-community@sha256:bd08fee5f6effb210e829f434e5b5341d9b5b321ddc47363a241853723c810eb

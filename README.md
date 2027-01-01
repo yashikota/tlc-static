@@ -80,8 +80,8 @@ Easiest: **Actions → Build and release TLC → Run workflow**, on `main`, with
 Or push the tag yourself:
 
 ```sh
-git tag v2026.12.31.001848
-git push origin v2026.12.31.001848
+git tag v2026.12.31.143017
+git push origin v2026.12.31.143017
 ```
 
 The tag must match the version in `ci/build.py`, or the release stops.
@@ -100,7 +100,7 @@ GitHub Actions then:
 
 ## Pinned inputs
 
-- TLA+ source: `209da27a13060a651238403573b68ee32f2cd952` (no patches)
+- TLA+ source: `76957193632dfd942458f266b907ed32d591e4fd` (no patches)
 - Linux amd64: GraalVM CE 25.0.2 + musl (image digest pinned)
 - Linux arm64: Liberica NIK 25 + musl (image digest pinned)
 - macOS / Windows: GraalVM CE 25.0.2
